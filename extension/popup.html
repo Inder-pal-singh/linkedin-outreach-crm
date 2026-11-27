@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/48.png" alt="" width="22" height="22" />
+      <strong>Connect Counter</strong>
+      <span id="who"></span>
+    </header>
+
+    <section class="today">
+      <div class="label">Connection requests today</div>
+      <div class="big"><span id="count">0</span><span id="target"></span></div>
+      <div class="bar"><div id="progress"></div></div>
+      <div class="adjust">
+        <button id="minus" title="Remove one (miscount)">−1</button>
+        <button id="plus" title="Add one by hand">+1</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="label">Last 7 days</div>
+      <div id="week" class="week"></div>
+    </section>
+
+    <section id="status" class="status"></section>
+
+    <details id="settings">
+      <summary>CRM connection</summary>
+      <label for="crm">CRM address</label>
+      <input id="crm" type="url" placeholder="https://crm.example.com" spellcheck="false" />
+      <div class="row">
+        <button id="save" class="primary">Connect</button>
+        <button id="syncNow">Sync now</button>
+        <a id="open" target="_blank" rel="noopener">Open CRM</a>
+      </div>
+      <p class="hint">Sign in to the CRM in this Chrome profile. Counts go to your own daily log.</p>
+    </details>
+
+    <details id="debug">
+      <summary>Detection log</summary>
+      <ul id="log" class="log"></ul>
+    </details>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
