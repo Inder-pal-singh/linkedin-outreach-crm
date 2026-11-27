@@ -5,6 +5,18 @@ A free, self-hosted CRM for teams doing LinkedIn outreach. It comes with a Chrom
 - **CRM:** a lead pipeline (Kanban), opening message templates, a daily outreach log per person, and a dashboard with conversion rates.
 - **Connect Counter extension:** counts each LinkedIn connection request as you send it, shows today's total in the toolbar, and adds it to your daily log in the CRM. Nobody on the team has to count by hand.
 
+## Two ways to use it
+
+**Option 1: Use the hosted version. No setup.**
+Don't want to deal with servers, databases and deployments? Use **[Sypike](https://sypike.com)**, the hosted version of this CRM. Pay a small one-time fee and your team's workspace is ready in minutes: room for up to 5 people, your own logo and colours, and the Chrome extension included. Hosting and updates are handled for you.
+
+👉 **[Get started at sypike.com](https://sypike.com)**
+
+**Option 2: Host it yourself. Free.**
+Run this open-source code on your own computer or server. You'll need Node.js, a MongoDB database and some comfort with a terminal. Everything you need is in this README, starting at [What you need](#1-what-you-need).
+
+---
+
 Built with Next.js 15, MongoDB and a plain JavaScript Chrome extension (Manifest V3). No paid services needed.
 
 Made and shared free by [Inder Pal Singh](https://github.com/Inder-pal-singh). Issues and pull requests are welcome.
